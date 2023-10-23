@@ -7,7 +7,7 @@
 
 ## Running SimPaths for the first time
 
-1. Locate the [SimPathsStart.java class](https://github.com/centreformicrosimulation/SimPaths/blob/main/src/main/java/simpaths/experiment/SimPathsStart.java).
+1. Locate the [SimPathsStart.java class](https://github.com/centreformicrosimulation/SimPaths/blob/main/src/main/java/simpaths/experiment/SimPathsStart.java). A detailed description the functionality it provides is available [here](https://github.com/centreformicrosimulation/SimPaths/wiki/SimPathsStart).
 2. Compile and run the SimPathsStart class.
 3. In the pop-up menu, select option number 4 and click "Next."
 
