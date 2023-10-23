@@ -6,17 +6,15 @@ The `SimPathsStart` class is the entry point for running the SimPaths microsimul
 
 This class handles the following primary functionalities:
 
-1. **Displaying a GUI:** By default, the class displays a GUI. Users can customize simulation settings via this interface before running the main model.
+1. **Displaying a GUI:** Users can define startup processes, such as selecting policies, modifying policies, or rebuilding the database, using the dialog box presented by this class.
 
-2. **Configuring Simulation Parameters:** The class adjusts country and start year based on data from an Excel file, ensuring flexibility in the simulation setup.
+2. **Selecting simulation country and start year:** The class adjusts country and start year based on user's choice. 
 
-3. **Starting the Simulation Engine:** It initializes the JAS-mine simulation engine, optionally creating and displaying a graphical user interface (MicrosimShell) for the simulation.
+3. **Starting the Simulation Engine:** It initializes the JAS-mine simulation engine, optionally creating and displaying a graphical user interface for the simulation.
 
 4. **Selecting and Starting an Experiment:** The `buildExperiment` method configures various components of the SimPaths model, including the model itself, a collector, and an observer.
 
-5. **Displaying a GUI Dialog:** Users can define startup processes, such as selecting policies, modifying policies, or rebuilding the database, using the dialog box presented by this class.
-
-6. **Creating Database Tables:** The `createDatabaseTables` method facilitates the creation of initial and donor population database tables based on user choices.
+5. **Creating Database Tables:** The `createDatabaseTables` method facilitates the creation of initial and donor population database tables based on user choices.
 
 ## Methods and Functionality
 
