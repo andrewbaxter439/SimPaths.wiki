@@ -40,20 +40,18 @@ This method displays a GUI for selecting the country and starting year for the s
 
 ### `constructAggregatePopulationCSVfile(Country country)` Method
 
-This method constructs a CSV file by aggregating data from multiple EUROMOD output text files for a specific country. It extracts relevant columns and creates a CSV file that serves as input data for the JAS-mine simulation model.
+This method constructs a CSV file by aggregating data from multiple UKMOD/EUROMOD output text files for a specific country. It extracts relevant columns and creates a CSV file that serves as input data for the creation of donor database tables.
 
 ### `createInitialDatabaseTablesFromCSVfile(Country country)` Method
 
-This method builds initial population database tables from CSV files. These tables represent the initial population for a specific country and are foundational for running simulations in the JAS-mine model.
+This method builds initial population database tables from initial population CSV files. These tables represent the initial population for a specific country and starting year and are foundational for running simulations in the JAS-mine model.
 
 ### `populateDonorTaxUnitTables(Country country)` Method
 
-This method populates donor tax unit tables with data evaluated from person-level data. It gathers information on income, earnings, and demographic characteristics and stores it in the database. The method calculates various attributes related to tax units and stores them in the database tables.
+This method populates donor tax unit tables with data from UKMOD/EUROMOD. It gathers information on gross and net income, demographic characteristics and benefits and stores it in the database. The method calculates various attributes related to tax units and adds them to the database tables.
 
 ## Usage
 
 The `SimPathsStart` class is used for configuring and initiating the SimPaths microsimulation model. It allows users to define the simulation environment, select policies, and set up the necessary database for the simulation.
 
 For detailed information on the SimPaths microsimulation model's implementation, please refer to the `SimPathsModel.java` class, which contains the core code of the model.
-
-**Note**: This documentation provides a high-level overview of the `SimPathsStart` class. For more detailed usage instructions and an in-depth understanding of the class's methods and properties, consult the source code and relevant project documentation.
