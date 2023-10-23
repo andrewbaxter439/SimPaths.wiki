@@ -6,3 +6,4 @@ This page explains how to run the SimPaths model from scratch.
 
 # Running SimPaths for the first time
 1. Find [SimPathsStart.java class](https://github.com/centreformicrosimulation/SimPaths/blob/main/src/main/java/simpaths/experiment/SimPathsStart.java)
+2. Compile and run SimPathsStart class. 
